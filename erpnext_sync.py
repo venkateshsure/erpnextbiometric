@@ -219,6 +219,7 @@ def update_shift_last_sync_timestamp(shift_type_device_mapping):
         all_devices_pushed = True
         pull_timestamp_array = []
         for device_id in shift_type_device_map['related_device_id']:
+            # print(device_id)
             if not status.get(f'{device_id}_push_timestamp'):
                 all_devices_pushed = False
                 break
